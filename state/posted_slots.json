@@ -2776,6 +2776,27 @@
       "last_attempt_at": "2026-12-04T04:44:38Z",
       "completed_at": "",
       "content_payload": {}
+    },
+    "2026-12-05_afternoon_2026-12-05T09:30:00Z": {
+      "slot_key": "2026-12-05_afternoon_2026-12-05T09:30:00Z",
+      "local_date": "2026-12-05",
+      "slot_name": "afternoon",
+      "due_at_utc": "2026-12-05T09:30:00Z",
+      "media_type": "REEL",
+      "pillar": "",
+      "topic": "",
+      "generation_status": "failed",
+      "content_hash": "",
+      "caption": "",
+      "local_media_path": "",
+      "asset_url": "",
+      "buffer_post_id": "",
+      "channel_id": "6ad3eff6778b240e2f3fae0d",
+      "scheduling_status": "failed",
+      "error_details": "Buffer GraphQL HTTP 401 error: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "last_attempt_at": "2026-12-04T17:11:54Z",
+      "completed_at": "",
+      "content_payload": {}
     }
   },
   "recent_history": []
